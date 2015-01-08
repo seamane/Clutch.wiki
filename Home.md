@@ -24,5 +24,4 @@
        2. frame count field
 
        3. description field
-
 7. 
