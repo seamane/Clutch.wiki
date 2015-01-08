@@ -7,8 +7,11 @@
 4. Add Shot button
 5. "My Tasks" link
 6. Drop down buttons for each shot
+    
     a. fix it so that the drop down appears underneath the button pressed
+    
     b. assign/unassign a member of project
+        
         1. can only assign users that are a member of the project and dynamically gives user options as they type (like facebook)
     c. posting a note emails necessary users
     d. for "Shot" drop down button
