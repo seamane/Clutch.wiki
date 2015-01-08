@@ -2,22 +2,22 @@
 1. Drop down buttons for each shot  
   a. fix it so that the drop down appears underneath the button pressed  
   b. assign/unassign a member of project  
-       1. can only assign users that are a member of the project and dynamically gives user   
+     1. can only assign users that are a member of the project and dynamically gives user   
         options as they type (like facebook)  
-   c. posting a note emails necessary users  
-   d. for "Shot" drop down button  
-       1. status option, changes color based on status  
-       2. frame count field  
-       3. description field 
+  c. posting a note emails necessary users  
+  d. for "Shot" drop down button  
+     1. status option, changes color based on status  
+     2. frame count field  
+     3. description field 
 2. Add Shot button
 3. Add "Previs" to accordion and create Previs table in database  
 4. Assets Manager  
-    a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
-    b. Due Dates (change colors)
+  a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
+  b. Due Dates (change colors)
 5. "My Tasks" button 
 6. messaging system for users working on same project
 7. forgot password link  
-    a. prompts user for email. Emails a code to user  
-    b. use code to allow creating a new password  
+  a. prompts user for email. Emails a code to user  
+  b. use code to allow creating a new password  
 8. Edit personal information  
 9. delete project
