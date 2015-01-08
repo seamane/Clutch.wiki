@@ -18,3 +18,6 @@
        3. description field  
 7. Edit personal information  
 8. Add "Previs" to accordion and create Previs table in database  
+9. Assets Manager  
+    a. Concept, Modeling, Shading fields (similar to sequence accordion...?)
+    b. Due Dates (change colors)
