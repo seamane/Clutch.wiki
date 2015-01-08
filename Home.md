@@ -15,10 +15,11 @@
 4. Assets Manager  
   a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
   b. Due Dates (change colors)
-5. "My Tasks" button 
-6. messaging system for users working on same project
-7. forgot password link  
+5. Directory Page  
+6. "My Tasks" button 
+7. messaging system for users working on same project
+8. forgot password link  
   a. prompts user for email. Emails a code to user  
   b. use code to allow creating a new password  
-8. Edit personal information  
-9. delete project
+9. Edit personal information  
+10. delete project
