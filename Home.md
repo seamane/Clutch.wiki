@@ -12,7 +12,7 @@
 2. Add Shot button
 3. Add "Previs" to accordion and create Previs table in database  
 4. Assets Manager  
-    a. Concept, Modeling, Shading fields (similar to sequence accordion...?)
+    a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
     b. Due Dates (change colors)
 5. "My Tasks" button 
 6. messaging system for users working on same project
