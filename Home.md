@@ -1,7 +1,7 @@
 # **Priority List:**(not complete)
-1. forgot password link
-    a. prompts user for email. Emails a code to user
-    b. use code to allow creating a new password
+1. forgot password link  
+    a. prompts user for email. Emails a code to user  
+    b. use code to allow creating a new password  
 2. delete project
 3. messaging system for users working on same project
 4. Add Shot button
