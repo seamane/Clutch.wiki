@@ -12,7 +12,7 @@
     
     b. assign/unassign a member of project
         
-        1. can only assign users that are a member of the project and dynamically gives user 
+       1. can only assign users that are a member of the project and dynamically gives user 
         options as they type (like facebook)
     c. posting a note emails necessary users
     d. for "Shot" drop down button
