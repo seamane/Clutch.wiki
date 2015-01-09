@@ -10,7 +10,7 @@
      1. status option, changes color based on status  
      2. frame count field  
      3. description field 
-2. Add Shot button
+2. Add Shot button **(Gavin)**
 3. Add "Previs" to accordion and create Previs table in database  
 4. Assets Manager  
   a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
