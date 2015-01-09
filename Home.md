@@ -15,7 +15,7 @@
 4. Assets Manager  
   a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
   b. Due Dates (change colors)
-5. Directory Page  
+5. Directory Page **(Trevor Barrus)**  
 6. "My Tasks" button 
 7. messaging system for users working on same project
 8. forgot password link  
