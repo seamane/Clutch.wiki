@@ -23,3 +23,7 @@
   b. use code to allow creating a new password  
 9. Edit personal information  
 10. delete project
+
+
+
+**EMAILING DONE BY ERIC**
