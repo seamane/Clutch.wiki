@@ -3,7 +3,7 @@
   a. fix it so that the drop down appears underneath the button pressed  
   b. posting a note emails necessary users  
   c. assign/unassign a member of project  
-     1. can only assign users that are a member of the project and dynamically gives user   
+     1. can only assign users that are a member of the project and dynamically gives user  
         options as they type (like facebook)  
 
   d. for "Shot" drop down button  
