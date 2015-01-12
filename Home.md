@@ -1,17 +1,17 @@
 # **Priority List:**(not complete)
 1. Drop down buttons for each shot  
-  a. fix it so that the drop down appears underneath the button pressed  
+  a. fix it so that the drop down appears underneath the button pressed **(Brennan)**  
   b. posting a note emails necessary users  
   c. assign/unassign a member of project  
      1. can only assign users that are a member of the project and dynamically gives user  
         options as they type (like facebook)  
 
-  d. for "Shot" drop down button  
+  d. for "Shot" drop down button **(Trevor Savage)**  
      1. status option, changes color based on status  
      2. frame count field  
-     3. description field 
+     3. description field(omit?) 
 2. Add Shot button **(Gavin)**
-3. Add "Previs" to accordion and create Previs table in database  
+3. Add "Previs" to accordion and create Previs table in database **(Eric)**  
 4. Assets Manager  
   a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
   b. Due Dates (change colors)
