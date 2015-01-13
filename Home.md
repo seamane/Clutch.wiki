@@ -1,5 +1,5 @@
 # **Priority List:**(not complete) 
-**EMAILING DONE BY ERIC** 
+**EMAILING DONE BY ERIC (done)** 
 
 
 1. Drop down buttons for each shot  
