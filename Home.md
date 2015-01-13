@@ -17,8 +17,9 @@
 3. Add "Previs" to accordion and create Previs table in database **(Eric, done)**  
 4. Assets Manager  
   a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
-  b. Due Dates (change colors)
-  c. Make a tab menu for "Shots" and "Assets" **(Eric)**
+  b. Due Dates (change colors)  
+  c. Make a tab menu for "Shots" and "Assets" **(Eric)**  
+  d. Create an "Add Asset" button  
 5. Directory Page **(Trevor Barrus)**  
 6. "My Tasks" button 
 7. messaging system for users working on same project
