@@ -14,7 +14,9 @@
      2. frame count field  
      3. description field(omit?) 
 2. Add Shot button **(Gavin)**
-3. Add "Previs" to accordion and create Previs table in database **(Eric)**  
+3. Add "Previs" to accordion and create Previs table in database
+***
+ **(Eric)**  
 4. Assets Manager  
   a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
   b. Due Dates (change colors)
