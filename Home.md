@@ -1,5 +1,4 @@
-# **Priority List:**(not complete)
-**EMAILING DONE BY ERIC**  
+# **Priority List:**(not complete) 
 1. Drop down buttons for each shot  
   a. fix it so that the drop down appears underneath the button pressed **(Brennan)**  
   b. posting a note emails necessary users  
