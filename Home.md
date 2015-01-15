@@ -3,7 +3,7 @@
 
 
 1. Drop down buttons for each shot  
-  a. fix it so that the drop down appears underneath the button pressed **(Brennan)**  
+  a. fix it so that the drop down appears underneath the button pressed **(done)**  
   b. posting a note emails necessary users  
   c. assign/unassign a member of project  
      1. can only assign users that are a member of the project and dynamically gives user  
