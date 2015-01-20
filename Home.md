@@ -16,7 +16,7 @@
 2. Add Shot button **(Gavin)**
 3. Add "Previs" to accordion and create Previs table in database **(Eric, done)**  
 4. Assets Manager **(Eric)**    
-  a. Concept, Modeling, Shading fields (similar to sequence accordion...?)  
+  a. Concept, Modeling, Shading fields (similar to sequence accordion...?)**(done)**  
   b. Due Dates (change colors)  
   c. Make a tab menu for "Shots" and "Assets" **(done)**  
   d. Create an "Add Asset" button **(done)**  
