@@ -13,7 +13,8 @@
      1. status option, changes color based on status  
      2. frame count field  
      3. description field(omit for now) 
-2. Add Shot button **(Gavin)**
+2. Add Shot button **(Gavin)**  
+2.5. Delete Shot/Sequence/Asset
 3. Add "Previs" to accordion and create Previs table in database **(Eric, done)**  
 4. Assets Manager **(Eric)**    
   a. Concept, Modeling, Shading fields (similar to sequence accordion...?)**(done)**  
@@ -21,7 +22,8 @@
   c. Make a tab menu for "Shots" and "Assets" **(done)**  
   d. Create an "Add Asset" button **(done)**  
 5. Directory Page **(Trevor Barrus)**  
-6. "My Tasks" button 
+6. "My Tasks" button  
+6.5. check files out remotely  
 7. messaging system for users working on same project
 8. forgot password link  
   a. prompts user for email. Emails a code to user  
