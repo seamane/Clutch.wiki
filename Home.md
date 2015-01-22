@@ -31,4 +31,7 @@
 
 
 
+Status:
+previs,animation,lighting,compositing,final,polish,done
 
+Types of assets feature.....
