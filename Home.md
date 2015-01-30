@@ -1,4 +1,4 @@
-# **Priority List:**(not complete) 
+# **Priority List:** 
 **EMAILING DONE BY ERIC (done)** 
 
 
@@ -12,7 +12,7 @@
      1. status option, changes color based on status  
      2. frame count field  
      3. description field(omit for now) 
-2. Add Shot button **(Gavin)**  
+2. Add Shot button **(Gavin)DONE**  
 2.5. Delete Shot/Sequence/Asset **(Trevor Barrus)**
 3. Add "Previs" to accordion and create Previs table in database **(Eric, done)**  
 4. Assets Manager     
