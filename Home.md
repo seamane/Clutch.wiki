@@ -11,7 +11,7 @@
   d. for "Shot" drop down button **(Trevor Savage)**  
      1. status option, changes color based on status  
      2. frame count field **(Gavin)**
-     3. description field(omit for now) 
+     3. description field  
 2. Add Shot button **(Gavin)DONE**  
 2.5. Delete Shot/Sequence/Asset **(Trevor Barrus, done)**
 3. Add "Previs" to accordion and create Previs table in database **(Eric, done)**  
