@@ -20,6 +20,7 @@
   b. Due Dates (change colors)  
   c. Make a tab menu for "Shots" and "Assets" **(done)**  
   d. Create an "Add Asset" button **(done)**  
+  e. Character and Environment headings, each with its own prop sub-heading  
 5. Directory Page **(Trevor Barrus, done)**  
 6. "My Tasks" button  
 6.5. check files out remotely  
