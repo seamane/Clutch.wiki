@@ -6,7 +6,7 @@
   a. fix it so that the drop down appears underneath the button pressed **(done)**  
   b. posting a note emails necessary users  
   c. assign/unassign a member of project**(Eric)**    
-     1. can only assign users that are a member of the project and dynamically gives user options as they type (like facebook)  
+     1. can only assign users that are a member of the project and dynamically gives user options as they type (like facebook)  (Trevor Savage)
 
   d. for "Shot" drop down button **(Trevor Savage)DONE**  
      1. status option, changes color based on status **DONE EXCEPT FOR COLOR** 
