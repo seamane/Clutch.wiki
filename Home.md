@@ -8,10 +8,10 @@
   c. assign/unassign a member of project**(Eric)**    
      1. can only assign users that are a member of the project and dynamically gives user options as they type (like facebook)  
 
-  d. for "Shot" drop down button **(Trevor Savage)**  
-     1. status option, changes color based on status  
-     2. frame count field  
-     3. description field  
+  d. for "Shot" drop down button **(Trevor Savage)DONE**  
+     1. status option, changes color based on status **DONE EXCEPT FOR COLOR** 
+     2. frame count field  **DONE**
+     3. description field  **DONE**
 2. Add Shot button **(Gavin)DONE**  
 2.5. Delete Shot/Sequence/Asset **(Trevor Barrus, done)**
 3. Add "Previs" to accordion and create Previs table in database **(Eric, done)**  
