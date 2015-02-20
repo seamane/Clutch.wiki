@@ -1,3 +1,20 @@
+# **To Do By 27 February**  
+1. Notes pop-up  
+2. Assign Member  
+3. Hide assign if already assigned  
+4. Edit assignment  
+5. Notes email correct members  
+6. Reformat shot drop down  
+
+
+
+
+
+
+
+
+
+
 # **Priority List:** 
 **EMAILING DONE BY ERIC (done)** 
 
