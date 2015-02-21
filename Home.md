@@ -4,7 +4,9 @@
 3. Hide assign if already assigned  
 4. Edit assignment  
 5. Notes email correct members  
-6. Reformat shot drop down  
+6. Reformat shot drop down 
+7. Show only 5 notes at a time
+8. delete notes 
 
 
 
