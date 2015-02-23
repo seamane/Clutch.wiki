@@ -6,7 +6,7 @@
 5. Notes email correct members  (DONE FOR ASSIGNMENT BUTTONS, NOT GENERIC NOTES)
 6. Reformat shot drop down 
 7. Show only 5 notes at a time
-8. delete notes 
+8. delete notes (DONE)
 
 
 
