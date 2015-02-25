@@ -1,11 +1,11 @@
 # **To Do By 27 February**  
 1. Notes pop-up  
-2. Assign Member  
-3. Hide assign if already assigned  
-4. Edit assignment  
-5. Notes email correct members  (DONE FOR ASSIGNMENT BUTTONS, NOT GENERIC NOTES)
+2. Assign Member (Eric)  
+3. Hide assign if already assigned (Eric)  
+4. Edit assignment (Eric)  
+5. Notes email correct members  (DONE FOR ASSIGNMENT BUTTONS, NOT GENERIC NOTES)(Barrus)
 6. Reformat shot drop down 
-7. Show only 5 notes at a time
+7. Show only 5 notes at a time (Savager)
 8. delete notes (DONE)
 
 
