@@ -1,7 +1,7 @@
 # **To Do By 27 February**  
 1. Notes pop-up  
 2. Assign Member (Eric,DONE)  
-3. Hide assign if already assigned (Eric)  
+3. Hide assign if already assigned (Eric,DONE)  
 4. Edit assignment (Eric)  
 5. Notes email correct members  (DONE FOR ASSIGNMENT BUTTONS, NOT GENERIC NOTES)(Barrus)
 6. Reformat shot drop down 
