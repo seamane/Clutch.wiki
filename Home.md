@@ -7,9 +7,8 @@
 4. Edit personal information  
 5. delete project  
   a. make sure it deletes everything having to do with that project (cascading?)  
-6. edit personal info  
-7. refactor tasks.html and views/app.js  
-8. tear foundation to shreads  
+6. refactor tasks.html and views/app.js  
+7. tear foundation to shreads  
 
 
 
