@@ -1,3 +1,21 @@
+# **Phase 2 Priority List**  
+1. Shots drop down redesign  
+2. messaging system for users working on same project  
+3. forgot password link  
+  a. prompts user for email. Emails a code to user  
+  b. use code to allow creating a new password  
+4. Edit personal information  
+5. delete project  
+  a. make sure it deletes everything having to do with that project (cascading?)  
+6. edit personal info  
+7. refactor tasks.html and views/app.js  
+8. tear foundation to shreads  
+
+
+
+
+
+
 # **To Do By 27 February**  
 1. Notes pop-up  (DONE)
 2. Assign Member (Eric,DONE)  
