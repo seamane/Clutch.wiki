@@ -8,7 +8,7 @@
 5. delete project  
   a. make sure it deletes everything having to do with that project (cascading?)  
 6. refactor tasks.html and views/app.js  
-7. tear foundation to shreads  
+7. tear foundation to shreds  
 
 
 
