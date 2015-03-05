@@ -1,4 +1,4 @@
-# **Phase 2 Priority List**  
+# **Phase 2 To Do List**  
 1. Shots drop down redesign  
 2. messaging system for users working on same project  
 3. forgot password link  
