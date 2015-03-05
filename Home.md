@@ -1,5 +1,6 @@
 # **Phase 2 To Do List**  
 1. Shots drop down redesign  
+  a. changes color based on status
 2. messaging system for users working on same project  
 3. forgot password link  
   a. prompts user for email. Emails a code to user  
@@ -9,6 +10,7 @@
   a. make sure it deletes everything having to do with that project (cascading?)  
 6. refactor tasks.html and views/app.js  
 7. tear foundation to shreds  
+8. add due dates to everything and have color change relative to due date  
 
 
 
