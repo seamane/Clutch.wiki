@@ -5,7 +5,7 @@
 3. forgot password link  
   a. prompts user for email. Emails a code to user  
   b. use code to allow creating a new password  
-4. Edit personal information  
+4. Edit personal information**(Eric)**  
 5. delete project  
   a. make sure it deletes everything having to do with that project (cascading?)  
 6. refactor tasks.html and views/app.js  
