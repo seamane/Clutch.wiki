@@ -5,11 +5,11 @@
 3. forgot password link  
   a. prompts user for email. Emails a code to user  
   b. use code to allow creating a new password  
-4. Edit personal information**(Eric)**  
+4. Edit personal information**(Trevor S)**  
 5. delete project  
   a. make sure it deletes everything having to do with that project (cascading?)  
-6. refactor tasks.html and views/app.js  
-7. tear foundation to shreds  
+6. refactor tasks.html and views/app.js**(Eric)**  
+7. tear foundation to shreds**(Trevor B)**  
 8. add due dates to everything and have color change relative to due date  
 
 
