@@ -1,5 +1,5 @@
 # **Phase 2 To Do List**  
-1. Shots drop down redesign**(Trevor B)**
+1. Shots drop down redesign**(Trevor B)**  
   a. changes color based on status
 2. messaging system for users working on same project  
 3. forgot password link  
