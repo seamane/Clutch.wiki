@@ -11,6 +11,7 @@
 6. refactor tasks.html and views/app.js**(Eric)**  
 7. tear foundation to shreds**(Trevor B)**  
 8. add due dates to everything and have color change relative to due date  
+9. make emails more informative (i.e. what shot/assignment the email is coming from)  
 
 
 
